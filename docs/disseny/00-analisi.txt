@@ -6,3 +6,15 @@ ENCERTS
 PROBLEMES
 - A la barra de navegació hi ha textos que están més enganxats que altres als del voltant
 - Hi ha espais mal aprofitats
+
+
+ENTREVISTA
+
+Com reserves (o reservaries) una classe o una pista?
+	Trucant al gimnas o si tenen pagina web i servei de reserva, des d'alla.
+
+Que et fa perdre temps o t'empipa quan ho fas?
+	Que no m'és fácil trovar on fer la reserva.
+
+Amb quin dispositiu i en quin momento del dia ho fas?
+	Ho faig amb el móvil i pel matí.
